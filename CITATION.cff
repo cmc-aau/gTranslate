@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+message: >-
+  If you use gTranslate, please cite the gTranslate manuscript below. gTranslate calls genes with
+  Prodigal, so please also cite Prodigal (see references).
+type: software
+title: gTranslate
+abstract: >-
+  Machine learning-based tool for predicting the translation table (11, 4 or 25) used by
+  prokaryotic genomes.
+authors:
+  - family-names: Chaumeil
+    given-names: Pierre-Alain
+    orcid: "https://orcid.org/0000-0003-0426-8445"
+    affiliation: >-
+      Center for Microbial Communities, Department of Chemistry and Bioscience, Aalborg University,
+      Denmark; Australian Centre for Ecogenomics, School of Chemistry and Molecular Biosciences,
+      The University of Queensland, Brisbane, Queensland, Australia
+  - family-names: Parks
+    given-names: Donovan H.
+    orcid: "https://orcid.org/0000-0001-6662-9010"
+    affiliation: >-
+      Center for Microbial Communities, Department of Chemistry and Bioscience, Aalborg University,
+      Denmark; Australian Centre for Ecogenomics, School of Chemistry and Molecular Biosciences,
+      The University of Queensland, Brisbane, Queensland, Australia
+repository-code: "https://github.com/cmc-aau/gTranslate"
+url: "https://cmc-aau.github.io/gTranslate/"
+license: GPL-3.0-only
+keywords:
+  - translation table
+  - genetic code
+  - prokaryotic genomes
+  - genomics
+  - bioinformatics
+preferred-citation:
+  type: article
+  title: "gTranslate: rapid and accurate translation table prediction for prokaryotic genomes"
+  authors:
+    - family-names: Chaumeil
+      given-names: Pierre-Alain
+      orcid: "https://orcid.org/0000-0003-0426-8445"
+    - family-names: Hugenholtz
+      given-names: Philip
+    - family-names: Parks
+      given-names: Donovan H.
+      orcid: "https://orcid.org/0000-0001-6662-9010"
+  journal: PeerJ
+  year: 2026
+  month: 10
+  volume: 14
+  start: e21825
+  doi: 10.7717/peerj.21825
+  url: "https://peerj.com/articles/21825/"
+references:
+  - type: article
+    title: >-
+      Prodigal: prokaryotic gene recognition and translation initiation site identification
+    authors:
+      - family-names: Hyatt
+        given-names: Doug
+      - family-names: Chen
+        given-names: Gwo-Liang
+      - family-names: LoCascio
+        given-names: Philip F.
+      - family-names: Land
+        given-names: Miriam L.
+      - family-names: Larimer
+        given-names: Frank W.
+      - family-names: Hauser
+        given-names: Loren J.
+    journal: BMC Bioinformatics
+    year: 2010
+    volume: 11
+    start: 119
+    doi: 10.1186/1471-2105-11-119
